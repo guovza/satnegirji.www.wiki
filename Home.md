@@ -1,6 +1,6 @@
 # Suoma-Davvisáme-Suoma sátnegirji
 
-## Rávvagiid
+## Rávvagat
 
 Jus geavahat ohcanmolssaeavttu 'Haku suomeksi' dahje 'Oza sámegillii', de don sáhtát geavahit ng. wildcard-mearkka * jogo ohcansáni álggus dahje loahpas dahje gos nu.
 
